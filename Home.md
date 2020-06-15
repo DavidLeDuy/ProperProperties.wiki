@@ -1,1 +1,1 @@
-# Welcome to the HSE-InfoSysG6 wiki!
+# Welcome to the ProperProperties wiki!
