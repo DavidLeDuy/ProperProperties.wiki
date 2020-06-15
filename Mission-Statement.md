@@ -1,0 +1,1 @@
+> ### The purpose of the ProperProperties database is to analyze the data we generate, and to supply information that supports the property management of our clients and the management services we provide to our tenants. 
